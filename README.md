@@ -1,5 +1,5 @@
 # Hi there, I'm Muhammad Areeb Rizwan 👋 
-### Mechanical Engineer & Automation Specialist | Innovating Smart Sustainable Manufacturing Systems.
+### Mechanical Engineer | Production and Smart Sustainable Manufacturing.
 
 "Bridging the gap between mechanical engineering and automation systems design for smart sustainable manufacturing."
 
